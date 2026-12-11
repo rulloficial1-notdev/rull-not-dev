@@ -8,6 +8,10 @@ frontend/dist/
 *.tsbuildinfo
 *.local
 
+# Cloudflare / Wrangler
+.wrangler/
+frontend/.wrangler/
+
 # Environment & IDE
 .env
 .env.*
