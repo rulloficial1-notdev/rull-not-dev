@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #171512;
+    --surface: #1f1c18;
+    --surface-hover: #27231e;
+    --border: #2e2923;
+    --text: #f4f0e7;
+    --text-muted: #a69f92;
+    --accent: #e76814;
+    --accent-soft: #e7681424;
+    color-scheme: dark;
+  }
+
+  html.light {
+    --bg: #f4f0e7;
+    --surface: #ece6da;
+    --surface-hover: #e3dccd;
+    --border: #d8d0c0;
+    --text: #171512;
+    --text-muted: #655e53;
+    --accent: #d4590a;
+    --accent-soft: #d4590a1f;
+    color-scheme: light;
+  }
+
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: #f4f0e7;
+  }
+}
+
+.font-mono-eyebrow {
+  font-variant-numeric: tabular-nums;
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(var(--border) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
